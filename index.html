@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CY-O-MATIC ✦ free goodies by cyber</title>
+<meta name="description" content="insert a coin, get a free goodie. blinkies, wallpapers and stickers by cyber, dispensed by a very dramatic vending machine.">
+<meta property="og:type" content="website"><meta property="og:title" content="CY-O-MATIC ✦ insert coin">
+<meta property="og:description" content="free blinkies, wallpapers and stickers by cyber. one coin, one goodie.">
+<meta property="og:image" content="https://cyberthreed.github.io/cy-o-matic/share.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0610">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Silkscreen&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="https://cyberthreed.github.io/portfolio/">cyber</a>
+  <button class="pill" id="soundBtn" aria-pressed="false">🔇 sound off</button>
+</header>
+
+<main class="stage">
+  <div class="machine" id="machine">
+    <div class="marquee" aria-hidden="true"><span class="bulbs"></span><b>CY-O-MATIC</b><span class="bulbs"></span></div>
+    <p class="tagline">✦ free goodies · one coin · zero refunds ✦</p>
+
+    <div class="body">
+      <div class="glass" id="glass" aria-label="the prizes inside the machine">
+        <div class="shine" aria-hidden="true"></div>
+        <div class="slots" id="slots"></div>
+      </div>
+
+      <div class="panel">
+        <div class="led" id="led" role="status" aria-live="polite">INSERT COIN</div>
+        <div class="slot-wrap">
+          <button class="coinslot" id="coinslot" aria-label="coin slot: insert a coin"><span></span></button>
+          <small>COINS ONLY<br>NO IOUs</small>
+        </div>
+        <div class="keypad" id="keypad" role="group" aria-label="keypad">
+          <button data-k="A">A</button><button data-k="1">1</button>
+          <button data-k="B">B</button><button data-k="2">2</button>
+          <button data-k="C">C</button><button data-k="3">3</button>
+          <button data-k="D">D</button><button data-k="clr" aria-label="clear">✕</button>
+        </div>
+        <button class="surprise" id="surprise">✦ SURPRISE ME</button>
+        <div class="sticker-note" aria-hidden="true">pls don't<br>shake me</div>
+      </div>
+    </div>
+
+    <button class="tray" id="tray" aria-label="pickup tray" disabled><span class="flap">PUSH</span><span class="drop" id="drop"></span></button>
+    <div class="feet" aria-hidden="true"><i></i><i></i></div>
+  </div>
+
+  <aside class="purse">
+    <h2>your coin purse</h2>
+    <div class="coins" id="coins"></div>
+    <p class="hint" id="hint">drag a coin into the slot (or tap one)</p>
+    <button class="under" id="under">👀 check under the machine</button>
+  </aside>
+</main>
+
+<section class="stash">
+  <h2>your stash <span id="stashCount">0/0</span></h2>
+  <div class="stash-row" id="stash"><p class="empty">nothing yet. go spend a coin ✦</p></div>
+</section>
+
+<dialog class="prize" id="prize" aria-labelledby="prizeName">
+  <div class="prize-in">
+    <span class="rare-tag" id="prizeRare" hidden>✦ RARE ✦</span>
+    <div class="prize-pic" id="prizePic"></div>
+    <small class="kind" id="prizeKind"></small>
+    <h3 id="prizeName"></h3>
+    <p class="blurb" id="prizeBlurb"></p>
+    <div class="prize-btns">
+      <a class="dl" id="prizeDl" href="#" download>↓ download it</a>
+      <button class="again" id="prizeAgain">keep vending</button>
+    </div>
+  </div>
+</dialog>
+
+<footer class="end">
+  made by <a href="https://cyberthreed.github.io/portfolio/">cyber</a> ✦ <a href="https://github.com/cyberthreed/cy-o-matic">the code</a> ✦ free for personal use, just don't sell my stuff ♡
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

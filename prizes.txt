@@ -1,0 +1,35 @@
+# ୨୧ CY-O-MATIC prize list ୨୧
+# this one file stocks the whole machine. add a line, drop the file in /prizes, push, done.
+#
+#   kind | name | file | rare
+#
+#   kind:  blinkie · wallpaper · sticker
+#   name:  what it's called on the prize card
+#   file:  where it lives, like prizes/stickers/my-sticker.png
+#   rare:  write "rare" at the end and it drops less often (with a ✦ RARE tag + sparkles)
+#
+# lines starting with # are notes. the machine shows up to 12 prizes at a time and restocks when it sells out.
+
+# ---------- wallpapers ----------
+wallpaper | Elsewhere Sky | prizes/wallpapers/elsewhere-sky.jpg | rare
+wallpaper | Orchid After Hours | prizes/wallpapers/orchid-after-hours.jpg | rare
+wallpaper | Chrome Horizon | prizes/wallpapers/chrome-horizon.jpg | rare
+
+# ---------- blinkies ----------
+blinkie | Cyber Wuz Hereee | prizes/blinkies/cyber-wuz-hereee.gif
+blinkie | Elsewhere | prizes/blinkies/elsewhere.gif
+blinkie | Elsewhere Rainbow | prizes/blinkies/elsewhere-rainbow.gif
+blinkie | Bubblegum Bloodbath | prizes/blinkies/bubblegum-bloodbath.gif
+blinkie | Video Game Vixen | prizes/blinkies/video-game-vixen.gif
+blinkie | Lollipop Chainsaw | prizes/blinkies/lollipop-chainsaw.gif
+blinkie | Apex Predator | prizes/blinkies/apex-predator.gif
+blinkie | Prettiest Girl in the Morgue | prizes/blinkies/prettiest-girl-in-the-morgue.gif
+blinkie | Stuck in the Machine | prizes/blinkies/stuck-in-the-machine.gif
+blinkie | Digital Experiment | prizes/blinkies/digital-experiment.gif
+blinkie | Digital Experiment (Terminal) | prizes/blinkies/digital-experiment-green-terminal.gif
+blinkie | Error: User Has Been Labotomized | prizes/blinkies/error-user-has-been-labotomized.gif
+blinkie | I'm Too High 4 This | prizes/blinkies/im-too-high-4-this.gif
+
+# ---------- stickers ----------
+# drop your sticker PNGs in prizes/stickers and add a line for each, like:
+# sticker | Byte Says Hi | prizes/stickers/byte-says-hi.png
